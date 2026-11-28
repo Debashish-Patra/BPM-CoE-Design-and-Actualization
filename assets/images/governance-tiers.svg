@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t d"><title id="t">Governance tiers</title><desc id="d">Three governance levels with rhythm, purpose and participants, plus a recommended business seat.</desc>
+<rect width="1200" height="520" fill="#F4F7FB"/>
+<text x="40" y="48" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#1F3A5F" text-anchor="start" font-weight="700">Three-tier governance</text>
+<text x="40" y="76" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6B7C" text-anchor="start">A common rhythm. Add the business to every tier that touches its processes.</text>
+<text x="40" y="502" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6B7C" text-anchor="start" font-style="italic">Original illustrative framework. No client data, systems or results are depicted.</text>
+<rect x="40" y="104" width="820" height="96" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<rect x="40" y="104" width="170" height="96" rx="10" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="60" y="146" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="start" font-weight="700">Strategic</text>
+<text x="60" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="start">Quarterly, about 2</text>
+<text x="60" y="186.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="start">hours</text>
+<text x="228" y="138.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1B2733" text-anchor="start" font-weight="700">Direction, funding and staffing decisions, priorities, escalations</text>
+<text x="228" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5B6B7C" text-anchor="start">Who: Executive sponsors, CoE lead and directors, delivery partner</text>
+<rect x="40" y="214" width="820" height="96" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<rect x="40" y="214" width="170" height="96" rx="10" fill="#2A9D8F" stroke="#2A9D8F" stroke-width="1.5"/>
+<text x="60" y="256" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="start" font-weight="700">Execution</text>
+<text x="60" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="start">Weekly, about 1 hour</text>
+<text x="228" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1B2733" text-anchor="start" font-weight="700">Workplan, ownership of playbooks and artifacts, training and rollout</text>
+<text x="228" y="284.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5B6B7C" text-anchor="start">Who: CoE directors, delivery partner team</text>
+<rect x="40" y="324" width="820" height="96" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<rect x="40" y="324" width="170" height="96" rx="10" fill="#5B6B7C" stroke="#5B6B7C" stroke-width="1.5"/>
+<text x="60" y="366" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#FFFFFF" text-anchor="start" font-weight="700">Operational</text>
+<text x="60" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="start">Weekly or as needed</text>
+<text x="228" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1B2733" text-anchor="start" font-weight="700">Project status, roadblocks, risks</text>
+<text x="228" y="394.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5B6B7C" text-anchor="start">Who: CoE lead, directors, delivery team</text>
+<rect x="890" y="104" width="270" height="316" rx="12" fill="#FFF6E5" stroke="#E9A23B" stroke-width="2"/>
+<text x="910" y="138" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#8A5A00" text-anchor="start" font-weight="700">Add the business</text>
+<text x="910" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">In many setups every seat is</text>
+<text x="910" y="184.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">held by the CoE or its delivery</text>
+<text x="910" y="202.45" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">partner. Seat process owners and</text>
+<text x="910" y="220.675" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">business area leads, at least</text>
+<text x="910" y="238.9" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">quarterly.</text>
+<text x="910" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start" font-weight="700">Why: adoption depends on the</text>
+<text x="910" y="318.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start" font-weight="700">people who own the processes.</text>
+</svg>

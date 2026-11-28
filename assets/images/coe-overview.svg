@@ -1,1 +1,46 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d"><title id="t">Overview of a business process CoE design</title><desc id="d">Six design components in order, each with the question it answers.</desc>
+<rect width="1200" height="500" fill="#F4F7FB"/>
+<text x="40" y="48" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#1F3A5F" text-anchor="start" font-weight="700">Designing a process centre of excellence</text>
+<text x="40" y="76" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6B7C" text-anchor="start">Six components, settled in this order. Each one narrows the next.</text>
+<text x="40" y="482" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6B7C" text-anchor="start" font-style="italic">Original illustrative framework. No client data, systems or results are depicted.</text>
+<polygon points="40,110 208,110 230,152.0 208,194 40,194" fill="#1F3A5F"/>
+<text x="141.0" y="157" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">1  Vision</text>
+<rect x="44" y="214" width="164" height="92" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<text x="56" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">What do we want to</text>
+<text x="56" y="258.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">be known for?</text>
+<polygon points="220,110 388,110 410,152.0 388,194 220,194 242,152.0" fill="#2A9D8F"/>
+<text x="321.0" y="157" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">2  Services</text>
+<rect x="224" y="214" width="164" height="92" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<text x="236" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">What do we offer,</text>
+<text x="236" y="258.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">and what comes</text>
+<text x="236" y="276.45" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">first?</text>
+<polygon points="400,110 568,110 590,152.0 568,194 400,194 422,152.0" fill="#1F3A5F"/>
+<text x="501.0" y="157" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">3  Operating model</text>
+<rect x="404" y="214" width="164" height="92" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<text x="416" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">Central, hybrid or</text>
+<text x="416" y="258.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">federated?</text>
+<polygon points="580,110 748,110 770,152.0 748,194 580,194 602,152.0" fill="#2A9D8F"/>
+<text x="681.0" y="157" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">4  Organization</text>
+<rect x="584" y="214" width="164" height="92" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<text x="596" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">Which roles,</text>
+<text x="596" y="258.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">sourced how?</text>
+<polygon points="760,110 928,110 950,152.0 928,194 760,194 782,152.0" fill="#1F3A5F"/>
+<text x="861.0" y="157" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">5  Governance</text>
+<rect x="764" y="214" width="164" height="92" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<text x="776" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">Who decides, and</text>
+<text x="776" y="258.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">who pays?</text>
+<polygon points="940,110 1108,110 1130,152.0 1108,194 940,194 962,152.0" fill="#2A9D8F"/>
+<text x="1041.0" y="157" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="700">6  Rollout</text>
+<rect x="944" y="214" width="164" height="92" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<text x="956" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">In which phases,</text>
+<text x="956" y="258.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">with what handover?</text>
+<rect x="40" y="336" width="1120" height="116" rx="10" fill="#FFFFFF" stroke="#D5DDE8" stroke-width="1.5"/>
+<text x="64" y="366" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1F3A5F" text-anchor="start" font-weight="700">What the CoE is</text>
+<text x="64" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">A small team that owns how the company documents, standardizes and</text>
+<text x="64" y="408.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">improves its processes. The business keeps ownership of the processes</text>
+<text x="64" y="426.45" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">themselves.</text>
+<text x="640" y="366" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1F3A5F" text-anchor="start" font-weight="700">How it grows</text>
+<text x="640" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">Start with the priority program, prove the standards, hand modeling</text>
+<text x="640" y="408.225" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">to the business in steps, then widen scope to other areas and</text>
+<text x="640" y="426.45" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1B2733" text-anchor="start">partner-run properties.</text>
+</svg>
