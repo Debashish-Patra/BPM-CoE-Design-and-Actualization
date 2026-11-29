@@ -8,7 +8,7 @@
 | Each team documents work its own way | Common structure, naming, notation and quality checks |
 | Process knowledge sits in individuals | A shared, current process library |
 | Big technology or operating model changes start without a clear picture of today | A baseline that can be reused for impact assessment |
-| Improvement ideas come from anecdote | Process data and a method to prioritize opportunities |
+| Improvement ideas come from anecdote or illustrative idea  | Process data and a method to prioritize opportunities |
 | Efforts stay inside functional silos | Cross-functional views of how work really flows |
 
 ## What the business should expect
