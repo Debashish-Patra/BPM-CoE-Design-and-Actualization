@@ -14,7 +14,7 @@ A useful picture is a restaurant group with many kitchens. Each kitchen cooks we
 
 | Component | Questions to answer |
 |---|---|
-| Vision & Design Blueprint | Are you advising teams, building/automating for them, or governing standards? |
+| Vision & Design Blueprint | What is the scope of CoE? What are the CoE’s identity, boundaries, and value proposition before you launch? Are you advising teams, building/automating for them, or governing standards? |
 | Services | What will the CoE offer the rest of the company? Which come first? |
 | Operating structure | Centralized, decentralized or federated? Where does it sit in the organization? How does it work with business lines? |
 | Organization | What roles are needed? How big is the team? What skills? Build, borrow or buy? |
