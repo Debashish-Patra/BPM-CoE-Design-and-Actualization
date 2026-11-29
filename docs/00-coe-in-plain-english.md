@@ -8,9 +8,9 @@ Every company runs on processes: how a booking gets made, how an invoice gets pa
 
 A useful picture is a restaurant group with many kitchens. Each kitchen cooks well, but each has its own version of the same recipe. The CoE is the team that keeps one recipe book, decides how recipes get written, trains the cooks to use it, checks the quality of what goes in, and helps kitchens improve their dishes. It does not run the kitchens. The kitchens (the business teams) keep ownership of their processes.
 
-![The six CoE design components in order, each with the question it answers](../assets/images/coe-overview.svg)
-
 ## The six components
+
+![The six CoE design components in order, each with the question it answers](../assets/images/coe-overview.svg)
 
 | Component | Questions to answer |
 |---|---|
