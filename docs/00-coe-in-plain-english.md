@@ -54,12 +54,6 @@ Control can also be split by level of detail. The central team owns the top leve
 
 One workable model is to fund the CoE by capacity, meaning the number of modelers engaged. It is simple to explain and easy to scale up or down. Its weakness is that it pays for effort, not results, so it needs outcome measures next to it and a clear plan for who funds the modelers once the work moves into the business.
 
-## How it stays honest
-
-- A governance rhythm with a strategic level, an execution level and an operational level, each with clear decision rights. Give the business areas a seat at these tables.
-- A way to request, review and approve changes to processes.
-- Metrics for the CoE itself: what it delivered, how good it was, how much the business used it.
-
 ## Ten things to remember
 
 1. A CoE looks after how work is described and improved. It does not own the work.
