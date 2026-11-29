@@ -32,7 +32,7 @@ An illustrative example, written for this guide: "We help the business agree on 
 
 ## Set the boundaries before the detail
 
-Agree early on what is in scope for the first year and what is not. It is easier to widen a small, clear scope than to narrow a vague one.
+Agree early on what is in scope for the first year and what is not. It is easier to widen a small, clear scope than to narrow a vague one. Another idea would be to focus on "What we do NOT do" thus, solidifying CoE’s identity, boundaries, and value proposition before we launch.
 
 ## Common design traps
 
