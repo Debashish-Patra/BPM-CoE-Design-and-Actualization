@@ -11,19 +11,6 @@ flowchart TD
     G --> M["Metrics, tools and artifacts"]
 ```
 
-![The six CoE design components in order, each with the question it answers](../assets/images/coe-overview.svg)
-
-## The six components
-
-| Component | Questions to answer |
-|---|---|
-| Services | What will the CoE offer the rest of the company? Which come first? |
-| Operating structure | Centralized, decentralized or federated? Where does it sit in the organization? How does it work with business lines? |
-| Organization | What roles are needed? How big is the team? What skills? Build, borrow or buy? |
-| Governance and processes | Which bodies govern the CoE? How are process changes and new requests approved? Who is responsible for what? |
-| Performance metrics | How will the CoE show it is delivering? |
-| Artifacts and tools | Which tools, templates, playbooks and standards does the team need? |
-
 ## Start with the vision
 
 A vision statement is one sentence on what the CoE is for and what it wants to be known for. A good one is:
